@@ -1,0 +1,30 @@
+# ---- 数据集原始 CSV ----
+# 原始 CSV 合计 293 MB，其中 RELATHE 单文件 147 MB 超过 GitHub 100 MB 单文件上限。
+# 因此改为通过仓库根目录的 datasets.zip 分发（42 MB），解压后即可运行。
+# 不要在这里加 *.zip 规则，否则 datasets.zip 也会被忽略。
+datasets/*.csv
+
+# ---- IDE / 编辑器 ----
+.idea/
+.vscode/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 运行产物与临时文件 ----
+*.log
+*.tmp
+~$*
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 本机工具配置 ----
+.workbuddy/
+.github-push.json
